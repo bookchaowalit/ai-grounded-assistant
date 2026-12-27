@@ -5,3 +5,8 @@ __pycache__/
 .coverage
 .DS_Store
 
+
+# environment files
+.env
+.env.*
+!.env.example
